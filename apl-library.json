@@ -1,0 +1,20 @@
+{
+  "name": "typeapi",
+  "package": "typeapi",
+  "version": "1.0.0",
+  "title": "مكتبة typeapi — مكتبة typeapi للغة APL للغة APL",
+  "description": "مكتبة typeapi للغة APL. كلمات عربية للغة APL تلف حزمة typeapi.",
+  "entry": "typeapi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "typeapi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "typeapi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-typeapi"
+}
